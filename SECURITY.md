@@ -6,7 +6,7 @@ This policy covers The Aris Club's public repositories under [github.com/the-ari
 
 ## Reporting a vulnerability
 
-Report privately by email to **thearisclub.hcmiu@gmail.com** with the subject `[SECURITY] <project>`. Do not open a public issue, discussion or pull request that describes the vulnerability.
+Report privately by email to **[thearisclub.hcmiu@gmail.com](mailto:thearisclub.hcmiu@gmail.com)** with the subject `[SECURITY] <project>`. Do not open a public issue, discussion or pull request that describes the vulnerability.
 
 Please include:
 
