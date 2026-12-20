@@ -1,0 +1,13 @@
+{
+  // markdownlint-cli2 configuration
+  "config": {
+    // Prose files wrap at arbitrary columns.
+    "MD013": false,
+    // profile/README.md is a GitHub profile page and uses inline HTML.
+    "MD033": false,
+    // profile/README.md starts with an HTML <p>, not a heading.
+    "MD041": false
+  },
+  "globs": ["**/*.md"],
+  "ignores": [".git/**", "node_modules/**"]
+}
